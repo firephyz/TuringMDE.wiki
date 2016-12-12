@@ -4,7 +4,7 @@ Kyle Burge and Prasidh Arora
 ***
 
 ### Proof of System
-
+https://youtu.be/GmdfgURZOWM
 
 ### Description of the Problem
 
